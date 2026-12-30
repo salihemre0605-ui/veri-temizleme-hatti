@@ -1,0 +1,4 @@
+age,fare,sex,embarked,pclass
+30.0,15,male,S,3
+,900,female,,1
+95.0,8,female,X,2
